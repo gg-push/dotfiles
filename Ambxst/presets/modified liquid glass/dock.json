@@ -1,0 +1,21 @@
+{
+    "enabled": true,
+    "height": 45,
+    "hoverRegionHeight": 16,
+    "hoverToReveal": true,
+    "iconSize": 32,
+    "ignoredAppRegexes": [
+        "quickshell.*",
+        "xdg-desktop-portal.*"
+    ],
+    "margin": 4,
+    "pinnedOnStartup": false,
+    "position": "right",
+    "screenList": [
+    ],
+    "showOverviewButton": true,
+    "showPinButton": true,
+    "showRunningIndicators": true,
+    "spacing": 4,
+    "theme": "default"
+}
