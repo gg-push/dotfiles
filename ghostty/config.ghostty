@@ -1,6 +1,6 @@
 # Font Configuration
-font-family = "IosevkaTerm Nerd Font"
-font-size = 13
+font-family = "Iosevka Nerd Font"
+font-size = 14
 font-style = normal
 font-style-bold = bold
 font-style-italic = italic
@@ -9,7 +9,7 @@ font-style-italic = italic
 font-thicken = true
 
 # Window settings
-window-padding-x = 10
+window-padding-x = 15
 window-padding-y = 10
 window-decoration = true
 
@@ -66,8 +66,7 @@ keybind = ctrl+shift+comma=reload_config
 keybind = ctrl+shift+f=toggle_fullscreen
 
 # Background and transparency
-background-opacity = 0.95
-background-blur-radius = 20
+background-opacity = 1
 
 # Confirm before closing
 confirm-close-surface = false
@@ -75,3 +74,8 @@ confirm-close-surface = false
 # Mouse
 mouse-hide-while-typing = true
 copy-on-select = true
+
+custom-shader-animation = true
+custom-shader = ~/.config/ghostty/shaders/tesla-coil.glsl
+custom-shader = ~/.config/ghostty/shaders/glow.glsl
+
