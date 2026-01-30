@@ -1,0 +1,1 @@
+/home/ib3kit/.cache/wal/base46-dark.lua

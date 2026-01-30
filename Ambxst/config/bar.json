@@ -1,22 +1,23 @@
 {
-    "position": "left",
-    "launcherIcon": "",
-    "launcherIconTint": true,
-    "launcherIconFullTint": true,
-    "launcherIconSize": 18,
-    "pillStyle": "squished",
-    "screenList": [],
-    "enableFirefoxPlayer": true,
+    "availableOnFullscreen": false,
     "barColor": [
         [
             "surface",
             0
         ]
     ],
-    "pinnedOnStartup": true,
-    "hoverToReveal": true,
+    "enableFirefoxPlayer": false,
     "hoverRegionHeight": 8,
+    "hoverToReveal": true,
+    "launcherIcon": "",
+    "launcherIconFullTint": true,
+    "launcherIconSize": 18,
+    "launcherIconTint": true,
+    "pillStyle": "default",
+    "pinnedOnStartup": true,
+    "position": "left",
+    "screenList": [
+    ],
     "showPinButton": true,
-    "availableOnFullscreen": false,
     "use12hFormat": false
 }

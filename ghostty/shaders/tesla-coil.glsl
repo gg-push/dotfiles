@@ -125,11 +125,11 @@ const float DURATION = 2.2;
 const float OPACITY = .001;
 const float TAIL_EXTENSION = 1.5;
 
-const vec4 TRAIL_COLOR = vec4(0.4, 0.85, 0.6, 1.0); // Greenish
+const vec4 TRAIL_COLOR = vec4(0.95, 0.35, 0.45, 1.0);        // Soft Watermelon Pink
 const vec4 CURRENT_CURSOR_COLOR = TRAIL_COLOR;
 const vec4 PREVIOUS_CURSOR_COLOR = TRAIL_COLOR;
-const vec4 TRAIL_COLOR_ACCENT = vec4(0.5, 1.0, 0.7, 1.0); // Brighter green variant
-const vec4 ELECTRIC_COLOR = vec4(0.3, 0.95, 0.6, 1.0); // Electric green color
+const vec4 TRAIL_COLOR_ACCENT = vec4(1.0, 0.6, 0.3, 1.0);    // Warm Sunset Orange
+const vec4 ELECTRIC_COLOR = vec4(1.0, 0.2, 0.5, 1.0);        // Vibrant Electric Rose/Pink
 
 void mainImage(out vec4 fragColor, in vec2 fragCoord) {
     #if !defined(WEB)

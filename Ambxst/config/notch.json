@@ -1,5 +1,5 @@
 {
-    "theme": "default",
+    "hoverRegionHeight": 16,
     "position": "top",
-    "hoverRegionHeight": 16
+    "theme": "default"
 }

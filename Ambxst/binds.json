@@ -2,7 +2,7 @@
     "ambxst": {
         "assistant": {
             "argument": "ambxst run assistant",
-            "dispatcher": "global",
+            "dispatcher": "exec",
             "key": "A",
             "modifiers": [
                 "SUPER"
@@ -10,7 +10,7 @@
         },
         "clipboard": {
             "argument": "ambxst run clipboard",
-            "dispatcher": "global",
+            "dispatcher": "exec",
             "key": "C",
             "modifiers": [
                 "SUPER"
@@ -20,14 +20,14 @@
             "argument": "ambxst run dashboard",
             "dispatcher": "exec",
             "flags": "",
-            "key": "D",
+            "key": "R",
             "modifiers": [
                 "SUPER"
             ]
         },
         "emoji": {
             "argument": "ambxst run emoji",
-            "dispatcher": "global",
+            "dispatcher": "exec",
             "key": "PERIOD",
             "modifiers": [
                 "SUPER"
@@ -35,16 +35,16 @@
         },
         "launcher": {
             "argument": "ambxst run launcher",
-            "dispatcher": "global",
+            "dispatcher": "exec",
             "flags": "r",
-            "key": "",
+            "key": "Super_L",
             "modifiers": [
                 "SUPER"
             ]
         },
         "notes": {
             "argument": "ambxst run notes",
-            "dispatcher": "global",
+            "dispatcher": "exec",
             "key": "N",
             "modifiers": [
                 "SUPER"
@@ -52,8 +52,8 @@
         },
         "system": {
             "config": {
-                "argument": "ambxst:config",
-                "dispatcher": "global",
+                "argument": "ambxst run config",
+                "dispatcher": "exec",
                 "flags": "",
                 "key": "C",
                 "modifiers": [
@@ -62,8 +62,8 @@
                 ]
             },
             "lens": {
-                "argument": "ambxst:lens",
-                "dispatcher": "global",
+                "argument": "ambxst run lens",
+                "dispatcher": "exec",
                 "flags": "",
                 "key": "A",
                 "modifiers": [
@@ -77,12 +77,12 @@
                 "flags": "",
                 "key": "L",
                 "modifiers": [
-                    "ALT"
+                    "SUPER"
                 ]
             },
             "overview": {
-                "argument": "ambxst:overview",
-                "dispatcher": "global",
+                "argument": "ambxst run overview",
+                "dispatcher": "exec",
                 "flags": "",
                 "key": "TAB",
                 "modifiers": [
@@ -90,8 +90,8 @@
                 ]
             },
             "powermenu": {
-                "argument": "ambxst:powermenu",
-                "dispatcher": "global",
+                "argument": "ambxst run powermenu",
+                "dispatcher": "exec",
                 "flags": "",
                 "key": "ESCAPE",
                 "modifiers": [
@@ -120,8 +120,8 @@
                 ]
             },
             "screenrecord": {
-                "argument": "ambxst:screenrecord",
-                "dispatcher": "global",
+                "argument": "ambxst run screenrecord",
+                "dispatcher": "exec",
                 "flags": "",
                 "key": "R",
                 "modifiers": [
@@ -130,8 +130,8 @@
                 ]
             },
             "screenshot": {
-                "argument": "ambxst:screenshot",
-                "dispatcher": "global",
+                "argument": "ambxst run screenshot",
+                "dispatcher": "exec",
                 "flags": "",
                 "key": "S",
                 "modifiers": [
@@ -140,8 +140,8 @@
                 ]
             },
             "tools": {
-                "argument": "ambxst:tools",
-                "dispatcher": "global",
+                "argument": "ambxst run tools",
+                "dispatcher": "exec",
                 "flags": "",
                 "key": "S",
                 "modifiers": [
@@ -151,7 +151,7 @@
         },
         "tmux": {
             "argument": "ambxst run tmux",
-            "dispatcher": "global",
+            "dispatcher": "exec",
             "key": "T",
             "modifiers": [
                 "SUPER"
@@ -159,7 +159,7 @@
         },
         "wallpapers": {
             "argument": "ambxst run wallpapers",
-            "dispatcher": "global",
+            "dispatcher": "exec",
             "key": "COMMA",
             "modifiers": [
                 "SUPER"
@@ -2187,6 +2187,54 @@
                 }
             ],
             "name": "Move Column To Workspace 10"
+        },
+        {
+            "actions": [
+                {
+                    "argument": "",
+                    "compositor": {
+                        "layouts": [
+                        ],
+                        "type": "hyprland"
+                    },
+                    "dispatcher": "fullscreen",
+                    "flags": ""
+                }
+            ],
+            "enabled": true,
+            "keys": [
+                {
+                    "key": "f",
+                    "modifiers": [
+                        "SUPER"
+                    ]
+                }
+            ],
+            "name": "fullscreen"
+        },
+        {
+            "actions": [
+                {
+                    "argument": "",
+                    "compositor": {
+                        "layouts": [
+                        ],
+                        "type": "hyprland"
+                    },
+                    "dispatcher": "togglefloating",
+                    "flags": ""
+                }
+            ],
+            "enabled": true,
+            "keys": [
+                {
+                    "key": "V",
+                    "modifiers": [
+                        "SUPER"
+                    ]
+                }
+            ],
+            "name": "floating"
         }
     ],
     "defaultAmbxstBinds": {

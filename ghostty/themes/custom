@@ -1,38 +1,38 @@
-background = #101510
-foreground = #e0e4db
-cursor-color = #9ed49d
-selection-background = #1f5027
-selection-foreground = #b9f0b8
+background = #18120b
+foreground = #ede0d4
+cursor-color = #f6bc70
+selection-background = #643f00
+selection-foreground = #ffddb5
 
 # ANSI Colors (0-15)
 # Black
-palette = 0=#313630
-palette = 8=#8c9389
+palette = 0=#3b342b
+palette = 8=#9c8f80
 
 # Red
 palette = 1=#ffb4ab
 palette = 9=#ffb4ab
 
 # Green  
-palette = 2=#a1ced6
-palette = 10=#a1ced6
+palette = 2=#b9cda0
+palette = 10=#b9cda0
 
 # Yellow
-palette = 3=#b9ccb5
-palette = 11=#b9ccb5
+palette = 3=#dec2a2
+palette = 11=#dec2a2
 
 # Blue
-palette = 4=#9ed49d
-palette = 12=#9ed49d
+palette = 4=#f6bc70
+palette = 12=#f6bc70
 
 # Magenta
-palette = 5=#1f4d53
-palette = 13=#bcebf2
+palette = 5=#3b4c29
+palette = 13=#d5eaba
 
 # Cyan
-palette = 6=#3a4b39
-palette = 14=#d4e8d0
+palette = 6=#57432b
+palette = 14=#fbdebc
 
 # White
-palette = 7=#e0e4db
-palette = 15=#e0e4db
+palette = 7=#ede0d4
+palette = 15=#ede0d4
